@@ -24,7 +24,7 @@ To be convenient with all the users, the script export some data to csv file :
 * `session_doi.csv`: CSV file to easily match a session_name and a doi.
 * `global-map.gpkg`: A geopackage with the footprint of all the sessions in the database. It can be easily load into QGIS to get the session name at your desired location. 
 * `metadata_images.csv`: Contains all frames metadata with the last multilabel predictions models.
-* `metadata_annotation.csv`: Contains all frames annotations.
+* `metadata_annotation.csv`: Contains all frames annotations. If two annotations for a frame, get the newest.
 * `darwincore_annotation.zip`: Zipped file with darwincore annotations.
 
 ## Run the script
