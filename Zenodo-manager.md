@@ -7,7 +7,7 @@ Seatizen atlas is a Zenodo deposit who contains information about all seatizen s
 Here the UML of the database. As you can see, it is really simple to extand the uml with other type of predictions like segmentations or monolabel.
 
 <div align="center">
-  <img src="https://github.com/SeatizenDOI/zenodo-tools/blob/dev/seatizen-atlas/src/sql_connector/uml/uml.svg?raw=True" alt="uml">
+  <img src="https://github.com/SeatizenDOI/zenodo-tools/blob/master/src/sql_connector/uml/uml.svg?raw=True" alt="uml">
 </div>
 
 ## Workflow
